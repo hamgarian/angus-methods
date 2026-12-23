@@ -18,7 +18,7 @@ python3 angus_methods.py ct --domain peakdesign.com
 python3 angus_methods.py ads --from-year 1950 --to-year 1964 --limit 5 --json
 ```
 
-Five searches require network access. DuckDB may download its httpfs extension on first use. Tests run offline. Add `--json` to any command for an object with rows, a warning and any summary fields. Default output is a table. Errors go to stderr with status 1. Limits default to 10; `ct` prints all names.
+All commands require network access. DuckDB may download its httpfs extension on first use. Tests run offline. Add `--json` to any command for an object with rows, a warning and any summary fields. Default output is a table. Errors go to stderr with status 1. Limits default to 10; `ct` prints all names.
 
 ## Reading results
 
